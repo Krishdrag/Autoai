@@ -1,0 +1,1487 @@
+[
+  {
+    "alpha": "2",
+    "beta": "48",
+    "gamma": "12",
+    "delta": "240",
+    "epsilon": "3",
+    "zeta": "Yes",
+    "eta": "AZ"
+  },
+  {
+    "alpha": "3",
+    "beta": "46",
+    "gamma": "18",
+    "delta": "230",
+    "epsilon": "5",
+    "zeta": "",
+    "eta": "VT"
+  },
+  {
+    "alpha": "4",
+    "beta": "44",
+    "gamma": "24",
+    "delta": "220",
+    "epsilon": "7",
+    "zeta": "No",
+    "eta": "PA"
+  },
+  {
+    "alpha": "5",
+    "beta": "42",
+    "gamma": "30",
+    "delta": "210",
+    "epsilon": "9",
+    "zeta": "Yes",
+    "eta": "OK"
+  },
+  {
+    "alpha": "6",
+    "beta": "44",
+    "gamma": "36",
+    "delta": "220",
+    "epsilon": "11",
+    "zeta": "Yes",
+    "eta": "MD"
+  },
+  {
+    "alpha": "7",
+    "beta": "46",
+    "gamma": "42",
+    "delta": "230",
+    "epsilon": "13",
+    "zeta": "No",
+    "eta": "OH"
+  },
+  {
+    "alpha": "8",
+    "beta": "48",
+    "gamma": "48",
+    "delta": "240",
+    "epsilon": "15",
+    "zeta": "Yes",
+    "eta": "AL"
+  },
+  {
+    "alpha": "9",
+    "beta": "50",
+    "gamma": "54",
+    "delta": "250",
+    "epsilon": "17",
+    "zeta": "No",
+    "eta": "AR"
+  },
+  {
+    "alpha": "5",
+    "beta": "40",
+    "gamma": "30",
+    "delta": "200",
+    "epsilon": "19",
+    "zeta": "Yes",
+    "eta": "GA"
+  },
+  {
+    "alpha": "5",
+    "beta": "38",
+    "gamma": "30",
+    "delta": "190",
+    "epsilon": "",
+    "zeta": "No",
+    "eta": "DE"
+  },
+  {
+    "alpha": "5",
+    "beta": "36",
+    "gamma": "30",
+    "delta": "180",
+    "epsilon": "23",
+    "zeta": "No",
+    "eta": "NV"
+  },
+  {
+    "alpha": "5",
+    "beta": "34",
+    "gamma": "30",
+    "delta": "170",
+    "epsilon": "25",
+    "zeta": "No",
+    "eta": "VA"
+  },
+  {
+    "alpha": "5",
+    "beta": "32",
+    "gamma": "30",
+    "delta": "160",
+    "epsilon": "27",
+    "zeta": "Yes",
+    "eta": "NM"
+  },
+  {
+    "alpha": "15",
+    "beta": "50",
+    "gamma": "90",
+    "delta": "250",
+    "epsilon": "29",
+    "zeta": "No",
+    "eta": "WV"
+  },
+  {
+    "alpha": "14",
+    "beta": "49",
+    "gamma": "84",
+    "delta": "245",
+    "epsilon": "31",
+    "zeta": "Yes",
+    "eta": "ID"
+  },
+  {
+    "alpha": "13",
+    "beta": "47",
+    "gamma": "78",
+    "delta": "235",
+    "epsilon": "33",
+    "zeta": "Yes",
+    "eta": "NH"
+  },
+  {
+    "alpha": "12",
+    "beta": "43",
+    "gamma": "72",
+    "delta": "215",
+    "epsilon": "35",
+    "zeta": "",
+    "eta": "OH"
+  },
+  {
+    "alpha": "12",
+    "beta": "40",
+    "gamma": "72",
+    "delta": "200",
+    "epsilon": "37",
+    "zeta": "No",
+    "eta": "NY"
+  },
+  {
+    "alpha": "12",
+    "beta": "37",
+    "gamma": "72",
+    "delta": "185",
+    "epsilon": "",
+    "zeta": "Yes",
+    "eta": "NM"
+  },
+  {
+    "alpha": "13",
+    "beta": "34",
+    "gamma": "78",
+    "delta": "170",
+    "epsilon": "41",
+    "zeta": "Yes",
+    "eta": "DC"
+  },
+  {
+    "alpha": "14",
+    "beta": "32",
+    "gamma": "84",
+    "delta": "160",
+    "epsilon": "43",
+    "zeta": "No",
+    "eta": "ME"
+  },
+  {
+    "alpha": "15",
+    "beta": "31",
+    "gamma": "90",
+    "delta": "155",
+    "epsilon": "45",
+    "zeta": "No",
+    "eta": "MI"
+  },
+  {
+    "alpha": "16",
+    "beta": "50",
+    "gamma": "96",
+    "delta": "250",
+    "epsilon": "47",
+    "zeta": "Yes",
+    "eta": "KS"
+  },
+  {
+    "alpha": "16",
+    "beta": "31",
+    "gamma": "96",
+    "delta": "155",
+    "epsilon": "49",
+    "zeta": "Yes",
+    "eta": "AK"
+  },
+  {
+    "alpha": "17",
+    "beta": "32",
+    "gamma": "102",
+    "delta": "160",
+    "epsilon": "",
+    "zeta": "Yes",
+    "eta": "VT"
+  },
+  {
+    "alpha": "18",
+    "beta": "34",
+    "gamma": "108",
+    "delta": "170",
+    "epsilon": "53",
+    "zeta": "Yes",
+    "eta": "NM"
+  },
+  {
+    "alpha": "19",
+    "beta": "37",
+    "gamma": "114",
+    "delta": "185",
+    "epsilon": "",
+    "zeta": "No",
+    "eta": "TX"
+  },
+  {
+    "alpha": "19",
+    "beta": "40",
+    "gamma": "114",
+    "delta": "200",
+    "epsilon": "57",
+    "zeta": "No",
+    "eta": "IN"
+  },
+  {
+    "alpha": "19",
+    "beta": "43",
+    "gamma": "114",
+    "delta": "215",
+    "epsilon": "59",
+    "zeta": "Yes",
+    "eta": "CT"
+  },
+  {
+    "alpha": "18",
+    "beta": "47",
+    "gamma": "108",
+    "delta": "235",
+    "epsilon": "62",
+    "zeta": "",
+    "eta": "SD"
+  },
+  {
+    "alpha": "17",
+    "beta": "49",
+    "gamma": "102",
+    "delta": "245",
+    "epsilon": "63",
+    "zeta": "No",
+    "eta": "MO"
+  },
+  {
+    "alpha": "23",
+    "beta": "50",
+    "gamma": "138",
+    "delta": "250",
+    "epsilon": "65",
+    "zeta": "No",
+    "eta": "NC"
+  },
+  {
+    "alpha": "23",
+    "beta": "47",
+    "gamma": "138",
+    "delta": "235",
+    "epsilon": "",
+    "zeta": "Yes",
+    "eta": "UT"
+  },
+  {
+    "alpha": "23",
+    "beta": "44",
+    "gamma": "138",
+    "delta": "220",
+    "epsilon": "69",
+    "zeta": "No",
+    "eta": "IL"
+  },
+  {
+    "alpha": "23",
+    "beta": "41",
+    "gamma": "138",
+    "delta": "205",
+    "epsilon": "71",
+    "zeta": "Yes",
+    "eta": "CA"
+  },
+  {
+    "alpha": "23",
+    "beta": "38",
+    "gamma": "138",
+    "delta": "190",
+    "epsilon": "73",
+    "zeta": "Yes",
+    "eta": "TN"
+  },
+  {
+    "alpha": "23",
+    "beta": "35",
+    "gamma": "138",
+    "delta": "175",
+    "epsilon": "75",
+    "zeta": "No",
+    "eta": "OR"
+  },
+  {
+    "alpha": "24",
+    "beta": "33",
+    "gamma": "144",
+    "delta": "165",
+    "epsilon": "77",
+    "zeta": "Yes",
+    "eta": "GA"
+  },
+  {
+    "alpha": "25",
+    "beta": "32",
+    "gamma": "150",
+    "delta": "160",
+    "epsilon": "79",
+    "zeta": "Yes",
+    "eta": "KY"
+  },
+  {
+    "alpha": "26",
+    "beta": "32",
+    "gamma": "156",
+    "delta": "160",
+    "epsilon": "81",
+    "zeta": "No",
+    "eta": "VA"
+  },
+  {
+    "alpha": "27",
+    "beta": "33",
+    "gamma": "162",
+    "delta": "165",
+    "epsilon": "83",
+    "zeta": "",
+    "eta": "MD"
+  },
+  {
+    "alpha": "28",
+    "beta": "35",
+    "gamma": "168",
+    "delta": "175",
+    "epsilon": "85",
+    "zeta": "No",
+    "eta": "HI"
+  },
+  {
+    "alpha": "28",
+    "beta": "38",
+    "gamma": "168",
+    "delta": "190",
+    "epsilon": "87",
+    "zeta": "No",
+    "eta": "IL"
+  },
+  {
+    "alpha": "28",
+    "beta": "41",
+    "gamma": "168",
+    "delta": "205",
+    "epsilon": "89",
+    "zeta": "Yes",
+    "eta": "WA"
+  },
+  {
+    "alpha": "28",
+    "beta": "44",
+    "gamma": "168",
+    "delta": "220",
+    "epsilon": "91",
+    "zeta": "Yes",
+    "eta": "MS"
+  },
+  {
+    "alpha": "28",
+    "beta": "47",
+    "gamma": "168",
+    "delta": "235",
+    "epsilon": "93",
+    "zeta": "Yes",
+    "eta": "SD"
+  },
+  {
+    "alpha": "28",
+    "beta": "50",
+    "gamma": "168",
+    "delta": "250",
+    "epsilon": "95",
+    "zeta": "No",
+    "eta": "SC"
+  },
+  {
+    "alpha": "30",
+    "beta": "27",
+    "gamma": "180",
+    "delta": "135",
+    "epsilon": "97",
+    "zeta": "No",
+    "eta": "IL"
+  },
+  {
+    "alpha": "30",
+    "beta": "24",
+    "gamma": "180",
+    "delta": "120",
+    "epsilon": "99",
+    "zeta": "Yes",
+    "eta": "MI"
+  },
+  {
+    "alpha": "30",
+    "beta": "21",
+    "gamma": "180",
+    "delta": "105",
+    "epsilon": "101",
+    "zeta": "No",
+    "eta": "VA"
+  },
+  {
+    "alpha": "30",
+    "beta": "18",
+    "gamma": "180",
+    "delta": "90",
+    "epsilon": "103",
+    "zeta": "Yes",
+    "eta": "ND"
+  },
+  {
+    "alpha": "30",
+    "beta": "15",
+    "gamma": "180",
+    "delta": "75",
+    "epsilon": "105",
+    "zeta": "Yes",
+    "eta": "ID"
+  },
+  {
+    "alpha": "30",
+    "beta": "12",
+    "gamma": "180",
+    "delta": "60",
+    "epsilon": "107",
+    "zeta": "",
+    "eta": "MT"
+  },
+  {
+    "alpha": "30",
+    "beta": "9",
+    "gamma": "180",
+    "delta": "45",
+    "epsilon": "109",
+    "zeta": "No",
+    "eta": "OR"
+  },
+  {
+    "alpha": "32",
+    "beta": "9",
+    "gamma": "192",
+    "delta": "45",
+    "epsilon": "",
+    "zeta": "No",
+    "eta": "DE"
+  },
+  {
+    "alpha": "34",
+    "beta": "10",
+    "gamma": "204",
+    "delta": "50",
+    "epsilon": "113",
+    "zeta": "No",
+    "eta": "CO"
+  },
+  {
+    "alpha": "35",
+    "beta": "11",
+    "gamma": "210",
+    "delta": "55",
+    "epsilon": "115",
+    "zeta": "No",
+    "eta": "ME"
+  },
+  {
+    "alpha": "36",
+    "beta": "13",
+    "gamma": "216",
+    "delta": "65",
+    "epsilon": "117",
+    "zeta": "No",
+    "eta": "PA"
+  },
+  {
+    "alpha": "36",
+    "beta": "16",
+    "gamma": "216",
+    "delta": "80",
+    "epsilon": "119",
+    "zeta": "Yes",
+    "eta": "WY"
+  },
+  {
+    "alpha": "36",
+    "beta": "19",
+    "gamma": "216",
+    "delta": "95",
+    "epsilon": "121",
+    "zeta": "No",
+    "eta": "WI"
+  },
+  {
+    "alpha": "36",
+    "beta": "22",
+    "gamma": "216",
+    "delta": "110",
+    "epsilon": "",
+    "zeta": "No",
+    "eta": "TX"
+  },
+  {
+    "alpha": "35",
+    "beta": "26",
+    "gamma": "210",
+    "delta": "130",
+    "epsilon": "125",
+    "zeta": "Yes",
+    "eta": "OR"
+  },
+  {
+    "alpha": "36",
+    "beta": "24",
+    "gamma": "216",
+    "delta": "120",
+    "epsilon": "127",
+    "zeta": "",
+    "eta": "OR"
+  },
+  {
+    "alpha": "34",
+    "beta": "27",
+    "gamma": "204",
+    "delta": "135",
+    "epsilon": "129",
+    "zeta": "No",
+    "eta": "AZ"
+  },
+  {
+    "alpha": "32",
+    "beta": "27",
+    "gamma": "192",
+    "delta": "135",
+    "epsilon": "131",
+    "zeta": "No",
+    "eta": "IN"
+  },
+  {
+    "alpha": "40",
+    "beta": "27",
+    "gamma": "240",
+    "delta": "135",
+    "epsilon": "133",
+    "zeta": "No",
+    "eta": "MT"
+  },
+  {
+    "alpha": "41",
+    "beta": "27",
+    "gamma": "246",
+    "delta": "135",
+    "epsilon": "135",
+    "zeta": "No",
+    "eta": "MN"
+  },
+  {
+    "alpha": "42",
+    "beta": "27",
+    "gamma": "252",
+    "delta": "135",
+    "epsilon": "",
+    "zeta": "No",
+    "eta": "CT"
+  },
+  {
+    "alpha": "43",
+    "beta": "27",
+    "gamma": "258",
+    "delta": "135",
+    "epsilon": "139",
+    "zeta": "No",
+    "eta": "RI"
+  },
+  {
+    "alpha": "44",
+    "beta": "27",
+    "gamma": "264",
+    "delta": "135",
+    "epsilon": "141",
+    "zeta": "Yes",
+    "eta": "CT"
+  },
+  {
+    "alpha": "45",
+    "beta": "27",
+    "gamma": "270",
+    "delta": "135",
+    "epsilon": "143",
+    "zeta": "Yes",
+    "eta": "NE"
+  },
+  {
+    "alpha": "46",
+    "beta": "27",
+    "gamma": "276",
+    "delta": "135",
+    "epsilon": "145",
+    "zeta": "",
+    "eta": "TN"
+  },
+  {
+    "alpha": "43",
+    "beta": "25",
+    "gamma": "258",
+    "delta": "125",
+    "epsilon": "",
+    "zeta": "Yes",
+    "eta": "MN"
+  },
+  {
+    "alpha": "43",
+    "beta": "23",
+    "gamma": "258",
+    "delta": "115",
+    "epsilon": "149",
+    "zeta": "Yes",
+    "eta": "ME"
+  },
+  {
+    "alpha": "43",
+    "beta": "21",
+    "gamma": "258",
+    "delta": "105",
+    "epsilon": "",
+    "zeta": "Yes",
+    "eta": "OH"
+  },
+  {
+    "alpha": "43",
+    "beta": "19",
+    "gamma": "258",
+    "delta": "95",
+    "epsilon": "153",
+    "zeta": "Yes",
+    "eta": "VA"
+  },
+  {
+    "alpha": "43",
+    "beta": "17",
+    "gamma": "258",
+    "delta": "85",
+    "epsilon": "155",
+    "zeta": "No",
+    "eta": "MN"
+  },
+  {
+    "alpha": "43",
+    "beta": "15",
+    "gamma": "258",
+    "delta": "75",
+    "epsilon": "157",
+    "zeta": "Yes",
+    "eta": "TN"
+  },
+  {
+    "alpha": "43",
+    "beta": "13",
+    "gamma": "258",
+    "delta": "65",
+    "epsilon": "159",
+    "zeta": "No",
+    "eta": "WV"
+  },
+  {
+    "alpha": "43",
+    "beta": "11",
+    "gamma": "258",
+    "delta": "55",
+    "epsilon": "161",
+    "zeta": "",
+    "eta": "WY"
+  },
+  {
+    "alpha": "43",
+    "beta": "9",
+    "gamma": "258",
+    "delta": "45",
+    "epsilon": "163",
+    "zeta": "No",
+    "eta": "CT"
+  },
+  {
+    "alpha": "42",
+    "beta": "9",
+    "gamma": "252",
+    "delta": "45",
+    "epsilon": "165",
+    "zeta": "No",
+    "eta": "NJ"
+  },
+  {
+    "alpha": "41",
+    "beta": "9",
+    "gamma": "246",
+    "delta": "45",
+    "epsilon": "167",
+    "zeta": "Yes",
+    "eta": "VA"
+  },
+  {
+    "alpha": "40",
+    "beta": "9",
+    "gamma": "240",
+    "delta": "45",
+    "epsilon": "",
+    "zeta": "No",
+    "eta": "CA"
+  },
+  {
+    "alpha": "44",
+    "beta": "9",
+    "gamma": "264",
+    "delta": "45",
+    "epsilon": "171",
+    "zeta": "No",
+    "eta": "MS"
+  },
+  {
+    "alpha": "45",
+    "beta": "9",
+    "gamma": "270",
+    "delta": "45",
+    "epsilon": "173",
+    "zeta": "No",
+    "eta": "OK"
+  },
+  {
+    "alpha": "46",
+    "beta": "9",
+    "gamma": "276",
+    "delta": "45",
+    "epsilon": "175",
+    "zeta": "Yes",
+    "eta": "OR"
+  },
+  {
+    "alpha": "50",
+    "beta": "27",
+    "gamma": "300",
+    "delta": "135",
+    "epsilon": "177",
+    "zeta": "No",
+    "eta": "AK"
+  },
+  {
+    "alpha": "50",
+    "beta": "24",
+    "gamma": "300",
+    "delta": "120",
+    "epsilon": "179",
+    "zeta": "Yes",
+    "eta": "NC"
+  },
+  {
+    "alpha": "50",
+    "beta": "21",
+    "gamma": "300",
+    "delta": "105",
+    "epsilon": "181",
+    "zeta": "",
+    "eta": "MI"
+  },
+  {
+    "alpha": "50",
+    "beta": "18",
+    "gamma": "300",
+    "delta": "90",
+    "epsilon": "",
+    "zeta": "Yes",
+    "eta": "MS"
+  },
+  {
+    "alpha": "50",
+    "beta": "15",
+    "gamma": "300",
+    "delta": "75",
+    "epsilon": "185",
+    "zeta": "Yes",
+    "eta": "RI"
+  },
+  {
+    "alpha": "50",
+    "beta": "12",
+    "gamma": "300",
+    "delta": "60",
+    "epsilon": "187",
+    "zeta": "No",
+    "eta": "FL"
+  },
+  {
+    "alpha": "50",
+    "beta": "9",
+    "gamma": "300",
+    "delta": "45",
+    "epsilon": "189",
+    "zeta": "No",
+    "eta": "KY"
+  },
+  {
+    "alpha": "52",
+    "beta": "9",
+    "gamma": "312",
+    "delta": "45",
+    "epsilon": "191",
+    "zeta": "No",
+    "eta": "KS"
+  },
+  {
+    "alpha": "54",
+    "beta": "10",
+    "gamma": "324",
+    "delta": "50",
+    "epsilon": "",
+    "zeta": "No",
+    "eta": "WV"
+  },
+  {
+    "alpha": "55",
+    "beta": "11",
+    "gamma": "330",
+    "delta": "55",
+    "epsilon": "195",
+    "zeta": "No",
+    "eta": "MN"
+  },
+  {
+    "alpha": "56",
+    "beta": "13",
+    "gamma": "336",
+    "delta": "65",
+    "epsilon": "197",
+    "zeta": "Yes",
+    "eta": "FL"
+  },
+  {
+    "alpha": "56",
+    "beta": "16",
+    "gamma": "336",
+    "delta": "80",
+    "epsilon": "",
+    "zeta": "",
+    "eta": "NY"
+  },
+  {
+    "alpha": "56",
+    "beta": "19",
+    "gamma": "336",
+    "delta": "95",
+    "epsilon": "201",
+    "zeta": "No",
+    "eta": "TN"
+  },
+  {
+    "alpha": "56",
+    "beta": "22",
+    "gamma": "336",
+    "delta": "110",
+    "epsilon": "203",
+    "zeta": "No",
+    "eta": "NY"
+  },
+  {
+    "alpha": "55",
+    "beta": "26",
+    "gamma": "330",
+    "delta": "130",
+    "epsilon": "205",
+    "zeta": "Yes",
+    "eta": "WV"
+  },
+  {
+    "alpha": "56",
+    "beta": "24",
+    "gamma": "336",
+    "delta": "120",
+    "epsilon": "207",
+    "zeta": "Yes",
+    "eta": "WY"
+  },
+  {
+    "alpha": "54",
+    "beta": "27",
+    "gamma": "324",
+    "delta": "135",
+    "epsilon": "209",
+    "zeta": "No",
+    "eta": "KY"
+  },
+  {
+    "alpha": "52",
+    "beta": "27",
+    "gamma": "312",
+    "delta": "135",
+    "epsilon": "211",
+    "zeta": "Yes",
+    "eta": "NV"
+  },
+  {
+    "alpha": "60",
+    "beta": "7",
+    "gamma": "360",
+    "delta": "35",
+    "epsilon": "213",
+    "zeta": "Yes",
+    "eta": "MN"
+  },
+  {
+    "alpha": "61",
+    "beta": "7",
+    "gamma": "366",
+    "delta": "35",
+    "epsilon": "215",
+    "zeta": "Yes",
+    "eta": "OH"
+  },
+  {
+    "alpha": "62",
+    "beta": "7",
+    "gamma": "372",
+    "delta": "35",
+    "epsilon": "",
+    "zeta": "No",
+    "eta": "WV"
+  },
+  {
+    "alpha": "63",
+    "beta": "7",
+    "gamma": "378",
+    "delta": "35",
+    "epsilon": "219",
+    "zeta": "No",
+    "eta": "CT"
+  },
+  {
+    "alpha": "64",
+    "beta": "7",
+    "gamma": "384",
+    "delta": "35",
+    "epsilon": "221",
+    "zeta": "No",
+    "eta": "WY"
+  },
+  {
+    "alpha": "65",
+    "beta": "7",
+    "gamma": "390",
+    "delta": "35",
+    "epsilon": "223",
+    "zeta": "No",
+    "eta": "CT"
+  },
+  {
+    "alpha": "66",
+    "beta": "7",
+    "gamma": "396",
+    "delta": "35",
+    "epsilon": "225",
+    "zeta": "Yes",
+    "eta": "AL"
+  },
+  {
+    "alpha": "63",
+    "beta": "5",
+    "gamma": "378",
+    "delta": "25",
+    "epsilon": "227",
+    "zeta": "Yes",
+    "eta": "NV"
+  },
+  {
+    "alpha": "63",
+    "beta": "3",
+    "gamma": "378",
+    "delta": "15",
+    "epsilon": "",
+    "zeta": "Yes",
+    "eta": "WV"
+  },
+  {
+    "alpha": "63",
+    "beta": "1",
+    "gamma": "378",
+    "delta": "5",
+    "epsilon": "231",
+    "zeta": "No",
+    "eta": "AZ"
+  },
+  {
+    "alpha": "63",
+    "beta": "-1",
+    "gamma": "378",
+    "delta": "-5",
+    "epsilon": "233",
+    "zeta": "",
+    "eta": "PA"
+  },
+  {
+    "alpha": "63",
+    "beta": "-3",
+    "gamma": "378",
+    "delta": "-15",
+    "epsilon": "235",
+    "zeta": "No",
+    "eta": "MD"
+  },
+  {
+    "alpha": "63",
+    "beta": "-5",
+    "gamma": "378",
+    "delta": "-25",
+    "epsilon": "237",
+    "zeta": "No",
+    "eta": "DC"
+  },
+  {
+    "alpha": "63",
+    "beta": "-7",
+    "gamma": "378",
+    "delta": "-35",
+    "epsilon": "239",
+    "zeta": "Yes",
+    "eta": "MT"
+  },
+  {
+    "alpha": "63",
+    "beta": "-9",
+    "gamma": "378",
+    "delta": "-45",
+    "epsilon": "",
+    "zeta": "Yes",
+    "eta": "NE"
+  },
+  {
+    "alpha": "63",
+    "beta": "-11",
+    "gamma": "378",
+    "delta": "-55",
+    "epsilon": "243",
+    "zeta": "Yes",
+    "eta": "SD"
+  },
+  {
+    "alpha": "62",
+    "beta": "-11",
+    "gamma": "372",
+    "delta": "-55",
+    "epsilon": "245",
+    "zeta": "Yes",
+    "eta": "KS"
+  },
+  {
+    "alpha": "61",
+    "beta": "-11",
+    "gamma": "366",
+    "delta": "-55",
+    "epsilon": "247",
+    "zeta": "",
+    "eta": "WI"
+  },
+  {
+    "alpha": "60",
+    "beta": "-11",
+    "gamma": "360",
+    "delta": "-55",
+    "epsilon": "249",
+    "zeta": "No",
+    "eta": "WY"
+  },
+  {
+    "alpha": "64",
+    "beta": "-11",
+    "gamma": "384",
+    "delta": "-55",
+    "epsilon": "",
+    "zeta": "No",
+    "eta": "NJ"
+  },
+  {
+    "alpha": "65",
+    "beta": "-11",
+    "gamma": "390",
+    "delta": "-55",
+    "epsilon": "253",
+    "zeta": "No",
+    "eta": "SD"
+  },
+  {
+    "alpha": "66",
+    "beta": "-11",
+    "gamma": "396",
+    "delta": "-55",
+    "epsilon": "",
+    "zeta": "",
+    "eta": "FL"
+  },
+  {
+    "alpha": "69",
+    "beta": "7",
+    "gamma": "414",
+    "delta": "35",
+    "epsilon": "257",
+    "zeta": "No",
+    "eta": "IL"
+  },
+  {
+    "alpha": "70",
+    "beta": "7",
+    "gamma": "420",
+    "delta": "35",
+    "epsilon": "259",
+    "zeta": "Yes",
+    "eta": "IN"
+  },
+  {
+    "alpha": "71",
+    "beta": "7",
+    "gamma": "426",
+    "delta": "35",
+    "epsilon": "261",
+    "zeta": "Yes",
+    "eta": "MT"
+  },
+  {
+    "alpha": "72",
+    "beta": "7",
+    "gamma": "432",
+    "delta": "35",
+    "epsilon": "263",
+    "zeta": "No",
+    "eta": "MI"
+  },
+  {
+    "alpha": "73",
+    "beta": "7",
+    "gamma": "438",
+    "delta": "35",
+    "epsilon": "265",
+    "zeta": "No",
+    "eta": "NY"
+  },
+  {
+    "alpha": "74",
+    "beta": "7",
+    "gamma": "444",
+    "delta": "35",
+    "epsilon": "267",
+    "zeta": "Yes",
+    "eta": "SD"
+  },
+  {
+    "alpha": "75",
+    "beta": "7",
+    "gamma": "450",
+    "delta": "35",
+    "epsilon": "269",
+    "zeta": "",
+    "eta": "CT"
+  },
+  {
+    "alpha": "76",
+    "beta": "7",
+    "gamma": "456",
+    "delta": "35",
+    "epsilon": "",
+    "zeta": "Yes",
+    "eta": "NJ"
+  },
+  {
+    "alpha": "77",
+    "beta": "7",
+    "gamma": "462",
+    "delta": "35",
+    "epsilon": "273",
+    "zeta": "",
+    "eta": "CT"
+  },
+  {
+    "alpha": "78",
+    "beta": "7",
+    "gamma": "468",
+    "delta": "35",
+    "epsilon": "",
+    "zeta": "Yes",
+    "eta": "SD"
+  },
+  {
+    "alpha": "79",
+    "beta": "7",
+    "gamma": "474",
+    "delta": "35",
+    "epsilon": "277",
+    "zeta": "Yes",
+    "eta": "TX"
+  },
+  {
+    "alpha": "74",
+    "beta": "5",
+    "gamma": "444",
+    "delta": "25",
+    "epsilon": "279",
+    "zeta": "No",
+    "eta": "KS"
+  },
+  {
+    "alpha": "74",
+    "beta": "3",
+    "gamma": "444",
+    "delta": "15",
+    "epsilon": "281",
+    "zeta": "No",
+    "eta": "NJ"
+  },
+  {
+    "alpha": "74",
+    "beta": "1",
+    "gamma": "444",
+    "delta": "5",
+    "epsilon": "283",
+    "zeta": "No",
+    "eta": "NY"
+  },
+  {
+    "alpha": "74",
+    "beta": "-1",
+    "gamma": "444",
+    "delta": "-5",
+    "epsilon": "285",
+    "zeta": "",
+    "eta": "AK"
+  },
+  {
+    "alpha": "74",
+    "beta": "-3",
+    "gamma": "444",
+    "delta": "-15",
+    "epsilon": "287",
+    "zeta": "No",
+    "eta": "MI"
+  },
+  {
+    "alpha": "74",
+    "beta": "-5",
+    "gamma": "444",
+    "delta": "-25",
+    "epsilon": "289",
+    "zeta": "Yes",
+    "eta": "FL"
+  },
+  {
+    "alpha": "74",
+    "beta": "-7",
+    "gamma": "444",
+    "delta": "-35",
+    "epsilon": "291",
+    "zeta": "",
+    "eta": "DE"
+  },
+  {
+    "alpha": "74",
+    "beta": "-9",
+    "gamma": "444",
+    "delta": "-45",
+    "epsilon": "293",
+    "zeta": "Yes",
+    "eta": "TX"
+  },
+  {
+    "alpha": "74",
+    "beta": "-11",
+    "gamma": "444",
+    "delta": "-55",
+    "epsilon": "295",
+    "zeta": "Yes",
+    "eta": "GA"
+  },
+  {
+    "alpha": "83",
+    "beta": "7",
+    "gamma": "498",
+    "delta": "35",
+    "epsilon": "297",
+    "zeta": "",
+    "eta": "KY"
+  },
+  {
+    "alpha": "83",
+    "beta": "5",
+    "gamma": "498",
+    "delta": "25",
+    "epsilon": "",
+    "zeta": "No",
+    "eta": "NY"
+  },
+  {
+    "alpha": "83",
+    "beta": "3",
+    "gamma": "498",
+    "delta": "15",
+    "epsilon": "301",
+    "zeta": "Yes",
+    "eta": "OK"
+  },
+  {
+    "alpha": "83",
+    "beta": "1",
+    "gamma": "498",
+    "delta": "5",
+    "epsilon": "303",
+    "zeta": "Yes",
+    "eta": "KY"
+  },
+  {
+    "alpha": "83",
+    "beta": "-1",
+    "gamma": "498",
+    "delta": "-5",
+    "epsilon": "305",
+    "zeta": "No",
+    "eta": "OK"
+  },
+  {
+    "alpha": "83",
+    "beta": "-3",
+    "gamma": "498",
+    "delta": "-15",
+    "epsilon": "307",
+    "zeta": "No",
+    "eta": "HI"
+  },
+  {
+    "alpha": "83",
+    "beta": "-9",
+    "gamma": "498",
+    "delta": "-45",
+    "epsilon": "",
+    "zeta": "Yes",
+    "eta": "NM"
+  },
+  {
+    "alpha": "84",
+    "beta": "-10",
+    "gamma": "504",
+    "delta": "-50",
+    "epsilon": "311",
+    "zeta": "No",
+    "eta": "AR"
+  },
+  {
+    "alpha": "84",
+    "beta": "-8",
+    "gamma": "504",
+    "delta": "-40",
+    "epsilon": "313",
+    "zeta": "Yes",
+    "eta": "MO"
+  },
+  {
+    "alpha": "84",
+    "beta": "-4",
+    "gamma": "504",
+    "delta": "-20",
+    "epsilon": "315",
+    "zeta": "Yes",
+    "eta": "ID"
+  },
+  {
+    "alpha": "84",
+    "beta": "-2",
+    "gamma": "504",
+    "delta": "-10",
+    "epsilon": "317",
+    "zeta": "Yes",
+    "eta": "AK"
+  },
+  {
+    "alpha": "84",
+    "beta": "0",
+    "gamma": "504",
+    "delta": "0",
+    "epsilon": "319",
+    "zeta": "No",
+    "eta": "RI"
+  },
+  {
+    "alpha": "84",
+    "beta": "2",
+    "gamma": "504",
+    "delta": "10",
+    "epsilon": "321",
+    "zeta": "",
+    "eta": "MI"
+  },
+  {
+    "alpha": "84",
+    "beta": "4",
+    "gamma": "504",
+    "delta": "20",
+    "epsilon": "323",
+    "zeta": "Yes",
+    "eta": "LA"
+  },
+  {
+    "alpha": "84",
+    "beta": "6",
+    "gamma": "504",
+    "delta": "30",
+    "epsilon": "325",
+    "zeta": "Yes",
+    "eta": "MI"
+  },
+  {
+    "alpha": "84",
+    "beta": "8",
+    "gamma": "504",
+    "delta": "40",
+    "epsilon": "",
+    "zeta": "No",
+    "eta": "NJ"
+  },
+  {
+    "alpha": "84",
+    "beta": "-9",
+    "gamma": "504",
+    "delta": "-45",
+    "epsilon": "329",
+    "zeta": "Yes",
+    "eta": "LA"
+  },
+  {
+    "alpha": "85",
+    "beta": "-9",
+    "gamma": "510",
+    "delta": "-45",
+    "epsilon": "331",
+    "zeta": "Yes",
+    "eta": "NJ"
+  }
+]
